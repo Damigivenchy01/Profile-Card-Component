@@ -1,0 +1,243 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary-color: #3a86ff;
+  --secondary-color: #8338ec;
+  --text-color: #333;
+  --light-bg: #f8f9fa;
+  --card-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  --border-radius: 12px;
+  --transition: all 0.3s ease;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  color: var(--text-color);
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.profile-card {
+  background-color: white;
+  border-radius: var(--border-radius);
+  box-shadow: var(--card-shadow);
+  overflow: hidden;
+  max-width: 900px;
+  width: 100%;
+  transition: var(--transition);
+}
+
+.profile-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+@media (min-width: 768px) {
+  .profile-card__content {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 30px;
+  }
+}
+
+.profile-header {
+  padding: 30px;
+  background: linear-gradient(
+    135deg,
+    var(--primary-color),
+    var(--secondary-color)
+  );
+  color: white;
+  text-align: center;
+}
+
+.profile-name {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.profile-time {
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+.profile-body {
+  padding: 30px;
+}
+
+.profile-avatar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+@media (min-width: 768px) {
+  .profile-avatar {
+    margin-bottom: 0;
+  }
+}
+
+.avatar-image {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid var(--light-bg);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  margin-bottom: 15px;
+}
+
+.avatar-upload {
+  margin-top: 10px;
+}
+
+.upload-btn {
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: var(--transition);
+}
+
+.upload-btn:hover,
+.upload-btn:focus {
+  background-color: var(--secondary-color);
+  outline: none;
+}
+
+.profile-bio {
+  margin-bottom: 30px;
+}
+
+.bio-text {
+  line-height: 1.7;
+  color: #555;
+}
+
+.profile-social {
+  margin-bottom: 30px;
+}
+
+.social-title {
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+  color: var(--primary-color);
+}
+
+.social-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  list-style: none;
+}
+
+.social-link {
+  display: inline-block;
+  padding: 8px 16px;
+  background-color: var(--light-bg);
+  border-radius: 20px;
+  text-decoration: none;
+  color: var(--text-color);
+  transition: var(--transition);
+  font-weight: 500;
+}
+
+.social-link:hover,
+.social-link:focus {
+  background-color: var(--primary-color);
+  color: white;
+  transform: translateY(-2px);
+  outline: none;
+}
+
+.profile-interests {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 25px;
+}
+
+@media (min-width: 576px) {
+  .profile-interests {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.interest-section {
+  background-color: var(--light-bg);
+  padding: 20px;
+  border-radius: var(--border-radius);
+}
+
+.interest-title {
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+  color: var(--primary-color);
+  display: flex;
+  align-items: center;
+}
+
+.interest-title::before {
+  content: "";
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--primary-color);
+  margin-right: 10px;
+}
+
+.interest-list {
+  list-style: none;
+}
+
+.interest-item {
+  padding: 8px 0;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+  display: flex;
+  align-items: center;
+}
+
+.interest-item:last-child {
+  border-bottom: none;
+}
+
+.interest-item::before {
+  content: "•";
+  color: var(--primary-color);
+  margin-right: 10px;
+}
+
+a:focus,
+button:focus {
+  outline: 2px solid var(--primary-color);
+  outline-offset: 2px;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.time-update {
+  animation: pulse 0.5s ease;
+}

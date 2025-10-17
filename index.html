@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Profile Card Component</title>
+  </head>
+  <body>
+    <article class="profile-card" data-testid="test-profile-card">
+      <header class="profile-header">
+        <h2 class="profile-name" data-testid="test-user-name">
+          Oduwole Damilare Ridwan
+        </h2>
+        <p class="profile-time" data-testid="test-user-time"></p>
+      </header>
+
+      <div class="profile-card__content">
+        <div class="profile-avatar">
+          <figure>
+            <img
+              src="https://scontent.flos2-1.fna.fbcdn.net/v/t1.6435-9/61496775_608860572928281_8085854196231831552_n.jpg?_nc_cat=108&ccb=1-7&_nc_sid=a5f93a&_nc_eui2=AeHzF5zgoOX2LVtmBnqHGzwNq1HqM9EcR9urUeoz0RxH270UceZRd6c3Zei45uHqX86nGfDafIpDiWIbnY4lKY9V&_nc_ohc=2jIif9cLE9wQ7kNvwFCpGFf&_nc_oc=Admww031m9Ke02z7QERsaNgSp32u-AKJHsE7pDnDzG02fqQZYlgjdBSxMXiTSiN7Kzw&_nc_zt=23&_nc_ht=scontent.flos2-1.fna&_nc_gid=26_H9RXPStZtWTP5lDBCzQ&oh=00_AffOeWhlpjkRM1Szmp2zULd8Ha3BHlP543ZBUDgzPwpyDg&oe=69195E51"
+              alt="Profile photo of Oduwole Damilare"
+              class="avatar-image"
+              data-testid="test-user-avatar"
+            />
+            <figcaption>Oduwole Damilare Ridwan</figcaption>
+          </figure>
+        </div>
+
+        <div class="profile-body">
+          <section class="profile-bio">
+            <h3 class="visually-hidden">Biography</h3>
+            <p class="bio-text" data-testid="test-user-bio">
+              Frontend engineer with 2 years of experience building scalable web
+              applications. Passionate about creating accessible, performant,
+              and user-friendly digital experiences. Currently focused on Html,
+              Css, Javascript and React. In my free time, I watch movies and
+              play Games.
+            </p>
+          </section>
+
+          <nav class="profile-social" aria-label="Social media links">
+            <h3 class="social-title">Connect with me</h3>
+            <ul class="social-links" data-testid="test-user-social-links">
+              <li>
+                <a
+                  href="https://web.facebook.com/profile.php?id=100088127400028"
+                  class="social-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-testid="test-user-social-twitter"
+                  >Facebook</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://www.linkedin.com/in/damilare-oduwole-89179b368?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+                  class="social-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-testid="test-user-social-linkedin"
+                  >LinkedIn</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://github.com/Damigivenchy01?tab=repositories"
+                  class="social-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-testid="test-user-social-github"
+                  >GitHub</a
+                >
+              </li>
+            </ul>
+          </nav>
+
+          <div class="profile-interests">
+            <section class="interest-section">
+              <h3 class="interest-title">Hobbies</h3>
+              <ul class="interest-list" data-testid="test-user-hobbies">
+                <li class="interest-item">Coding</li>
+                <li class="interest-item">Hiking & Nature Exploration</li>
+                <li class="interest-item">Gaming</li>
+                <li class="interest-item">Watching Sci-Fi Movies</li>
+                <li class="interest-item">Traveling</li>
+              </ul>
+            </section>
+
+            <section class="interest-section">
+              <h3 class="interest-title">Dislikes</h3>
+              <ul class="interest-list" data-testid="test-user-dislikes">
+                <li class="interest-item">Traffic Jams</li>
+                <li class="interest-item">Poorly Documented Code</li>
+                <li class="interest-item">Cold Food</li>
+                <li class="interest-item">Unnecessary Meetings</li>
+                <li class="interest-item">Walking under the Sun</li>
+              </ul>
+            </section>
+          </div>
+        </div>
+      </div>
+    </article>
+    <script src="index.js"></script>
+  </body>
+</html>
